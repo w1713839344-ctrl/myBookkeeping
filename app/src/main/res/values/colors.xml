@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题色 -->
+    <color name="primary_yellow">#FFCA28</color>
+    <color name="primary_yellow_dark">#FFB300</color>
+    <color name="primary_yellow_light">#FFE082</color>
+
+    <!-- 背景与文字 -->
+    <color name="bg_gray">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider_color">#EEEEEE</color>
+
+    <!-- 金额颜色 -->
+    <color name="expense_amount">#212121</color>
+    <color name="income_amount">#00C853</color>
+
+    <!-- 分类图标颜色（与参考图接近） -->
+    <color name="cat_food">#FF7043</color>
+    <color name="cat_shopping">#AB47BC</color>
+    <color name="cat_traffic">#42A5F5</color>
+    <color name="cat_entertainment">#EC407A</color>
+    <color name="cat_medical">#EF5350</color>
+    <color name="cat_housing">#8D6E63</color>
+    <color name="cat_communication">#66BB6A</color>
+    <color name="cat_education">#FFA726</color>
+    <color name="cat_other">#BDBDBD</color>
+</resources>
